@@ -7,8 +7,8 @@ import requests
 from datetime import datetime
 
 # ─── CONFIG ───────────────────────────────────────────────────────────────────
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "YOUR_BOT_TOKEN_HERE")
-NEWS_API_KEY    = os.getenv("NEWS_API_KEY",    "YOUR_NEWSAPI_KEY_HERE")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "8620810878:AAEysVzqg-kbLBDnRiW5SGt9HGe7Z4kiGaY")
+NEWS_API_KEY    = os.getenv("NEWS_API_KEY",    "4f15795a6b43425a9c47d6ca5a2e3afb")
 
 GOLD_SYMBOL = "GC=F"
 OIL_SYMBOL  = "CL=F"
